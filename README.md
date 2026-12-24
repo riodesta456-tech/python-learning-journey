@@ -1,2 +1,3 @@
 # python-learning-journey
-Catatan Belajar Python saja
+
+Repositori ini berisi latihan dan catatan belajar Python saya.
