@@ -1,7 +1,19 @@
-# python-learning-journey
+# 🐍 Python Learning Journey
 
-Repositori ini berisi latihan dan catatan belajar Python saya.
+Repositori latihan belajar Python dari nol.
 
-## Daftar Latihan
-- `hello.py` — program pertama
-- `minggu-01/Pengenalan Python.py` — boolean dan tipe data
+## 📚 Daftar Latihan
+
+| Minggu | Topik |
+|--------|-------|
+| [minggu-01](./minggu-01/) | Pengenalan Python |
+| [minggu-02](./minggu-02/) | Operator & Ekspresi |
+| [minggu-03](./minggu-03/) | Perulangan (for & while) |
+| [minggu-04](./minggu-04/) | Studi Kasus Perulangan (Kasir & Rapor) |
+
+## 🚀 Cara Menjalankan
+
+```bash
+python minggu-02/aritmetika.py
+python minggu-03/for_dasar.py
+python minggu-04/studi_kasus_kasir.py
