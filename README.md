@@ -1,4 +1,4 @@
-# 🐍 Python Learning Journey
+# 🐍 Python Learning Journey By Destarioww
 
 Repositori latihan belajar Python dari nol berdasarkan modul perkuliahan Pengantar Pemrograman.
 
